@@ -348,7 +348,7 @@ Improving data interpretation for high-resolution spatial omics using computatio
 <div class="project" markdown="1">
 <img class="project-logo" src="../../img/project/HTOreader_icon.png" alt="HTOreader logo">
 <div class="project-body" markdown="1">
-### [HTOreader](https://github.com/WilsonImmunologyLab/HTOreader)
+### [HTOreader](/htoreader/)
 A hybrid single-cell demultiplexing strategy that increases both cell recovery rate and calling accuracy.
 </div>
 </div>

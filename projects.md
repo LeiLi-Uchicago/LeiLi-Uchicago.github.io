@@ -136,6 +136,7 @@ Software tools and research platforms I have built for immunology, virology, and
       <h3>HTOreader</h3>
       <p>A hybrid single-cell demultiplexing strategy that increases both cell recovery rate and calling accuracy.</p>
       <div class="project-links">
+        <a href="/htoreader/">Website</a>
         <a href="https://github.com/WilsonImmunologyLab/HTOreader">GitHub</a>
         <a href="https://academic.oup.com/bib/article/25/4/bbae254/7686601">Paper</a>
       </div>
