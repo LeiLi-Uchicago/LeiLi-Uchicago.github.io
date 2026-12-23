@@ -86,6 +86,7 @@ Software tools and research platforms I have built for immunology, virology, and
       <h3>PROS</h3>
       <p>Partitioned and Refined Oversampling Sketches: a Python package for selecting diversity-preserving subsets from large feature matrices, including single-cell embeddings, with optional covering-radius certification.</p>
       <div class="project-links">
+        <a href="https://leili-uchicago.github.io/PROS/">Website</a>
         <a href="https://github.com/LeiLi-Uchicago/PROS">GitHub</a>
         <a href="https://pypi.org/project/pros-sketch/">PyPI</a>
       </div>
@@ -109,6 +110,7 @@ Software tools and research platforms I have built for immunology, virology, and
       <h3>RSV Genomics</h3>
       <p>Screening clinically relevant genomic variations of respiratory syncytial virus (RSV) directly from NGS data.</p>
       <div class="project-links">
+        <a href="https://stjudecab.github.io/RSVreconPy/">Website</a>
         <a href="https://github.com/stjudecab/RSVreconPy">RSVreconPy</a>
         <a href="https://github.com/stjudecab/RSVrecon">RSVrecon</a>
         <a href="https://onlinelibrary.wiley.com/doi/10.1111/irv.70203">Paper</a>
@@ -170,6 +172,7 @@ Software tools and research platforms I have built for immunology, virology, and
       <h3>LinQ-View</h3>
       <p>A single-cell analysis strategy that integrates RNA and ADT profiles for cell heterogeneity identification.</p>
       <div class="project-links">
+        <a href="https://wilsonimmunologylab.github.io/LinQView/">Website</a>
         <a href="https://github.com/WilsonImmunologyLab/LinQView">GitHub</a>
         <a href="https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(21)00104-1">Paper</a>
       </div>

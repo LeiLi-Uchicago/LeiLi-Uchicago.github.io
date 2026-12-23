@@ -258,7 +258,7 @@ problems above. Written over the weight matrix &Theta; (features &times; tasks):
   <div class="mtl-term">
     <h4>R&#8321; — share across tasks</h4>
     <code>&lambda;&#8321; &middot; ||&Theta;||<sub>2,1</sub></code>
-    <p>An &#8467;<sub>2,1</sub> norm over rows couples the tasks: antigenicity-associated positions are selected jointly, so a task with 78 titers borrows strength from one with thousands.</p>
+    <p>An &#8467;<sub>2,1</sub> norm over rows couples the tasks: antigenicity-associated positions are selected jointly, so a task with 78 measurements borrows strength from one with thousands.</p>
   </div>
   <div class="mtl-term">
     <h4>R&#8322; — respect feature groups</h4>
@@ -276,7 +276,7 @@ problems above. Written over the weight matrix &Theta; (features &times; tasks):
 
 <ul class="mtl-list">
   <li><b>Tasks are learned, not assumed.</b> Low-rank matrix completion fills the sparse HI matrix, and spectral clustering recovers antigenic clusters; the boundaries between neighbouring clusters — the drift events — define the tasks. Two further datasets enter as tasks of their own, giving five in total.</li>
-  <li><b>Optimisation by ADMM.</b> The objective mixes three non-smooth penalties, two of them overlapping, so it is split with a slack variable and solved by alternating direction method of multipliers (&rho; = 1.5) — proximal updates in closed form for each penalty, implemented from scratch in MATLAB with no toolbox dependency.</li>
+  <li><b>Optimisation by ADMM.</b> The objective mixes three non-smooth penalties, two of them overlapping, so it is split with a slack variable and solved by alternating direction method of multipliers (initial &rho; = 1.5) — proximal updates in closed form for each penalty, implemented from scratch in MATLAB with no toolbox dependency.</li>
   <li><b>Hyperparameters by cross-validation.</b> &lambda;&#8321; = 0.1, &lambda;&#8322; = 0.1, &lambda;&#8323; = 5, chosen by 10-fold CV on RMSE.</li>
   <li><b>Features by bootstrap stability, not a single fit.</b> 100 resampled runs (80% of each task); only features selected in at least 80 of them are kept, which cut 167 candidates to 78 — 73 residues and all 5 non-conserved glycosylation sites.</li>
   <li><b>Prediction mixes global and local weights.</b> Antigenic distance between two viruses combines a shared global weight vector with cluster-specific weights (&mu; = 0.4); for viruses whose cluster is unclear or for cross-cluster and cross-host comparison, &mu; = 1 falls back to the global model alone.</li>

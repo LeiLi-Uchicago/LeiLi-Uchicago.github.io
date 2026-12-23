@@ -316,7 +316,7 @@ Email: lei.li[at]stjude.org or leilioxford[at]gmail.com
 <div class="project" markdown="1">
 <img class="project-logo" src="../../img/project/PROS_icon_transparent.png" alt="PROS logo">
 <div class="project-body" markdown="1">
-### [PROS](https://github.com/LeiLi-Uchicago/PROS)
+### [PROS](https://leili-uchicago.github.io/PROS/)
 A Python package for selecting diversity-preserving subsets from large datasets through partitioned oversampling and global refinement.
 </div>
 </div>
@@ -332,7 +332,7 @@ A comprehensive platform that tracks amino acid variation and clade evolution ac
 <div class="project" markdown="1">
 <img class="project-logo" src="../../img/project/RSVrecon_icon.png" alt="RSVrecon logo">
 <div class="project-body" markdown="1">
-### [RSVrecon](https://github.com/stjudecab/RSVreconPy)
+### [RSVrecon](https://stjudecab.github.io/RSVreconPy/)
 An efficient workflow to screen clinically relevant genomic variations of RSV from NGS data.
 </div>
 </div>
