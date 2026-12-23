@@ -378,6 +378,14 @@ A joint single-cell analysis strategy that integrates transcriptome and surface-
 </div>
 
 <div class="project" markdown="1">
+<img class="project-logo" src="../../img/project/MTL-SGL_icon_transparent.png" alt="MTL-SGL logo">
+<div class="project-body" markdown="1">
+### [MTL-SGL](/mtl-sgl/)
+A multi-task sparse group lasso model that quantifies influenza A(H1N1) antigenicity from hemagglutinin mutations and glycosylation changes.
+</div>
+</div>
+
+<div class="project" markdown="1">
 <img class="project-logo" src="../../img/project/Cookie_icon.png" alt="Cookie logo">
 <div class="project-body" markdown="1">
 ### [Cookie](https://wilsonimmunologylab.github.io/Cookie/)

@@ -177,6 +177,19 @@ Software tools and research platforms I have built for immunology, virology, and
   </div>
 
   <div class="project-card">
+    <img class="project-icon" src="/img/project/MTL-SGL_icon_transparent.png" alt="MTL-SGL logo">
+    <div class="project-body">
+      <h3>MTL-SGL</h3>
+      <p>A multi-task sparse group lasso model that quantifies influenza A(H1N1) antigenicity from hemagglutinin mutations and N-linked glycosylation changes.</p>
+      <div class="project-links">
+        <a href="/mtl-sgl/">Project page</a>
+        <a href="https://github.com/InfluenzaSystemsBiology/MTL-SGL">GitHub</a>
+        <a href="https://doi.org/10.1186/s12859-020-3527-5">Paper</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-card">
     <img class="project-icon" src="/img/project/Cookie_icon_transparent.png" alt="Cookie logo">
     <div class="project-body">
       <h3>Cookie</h3>
@@ -205,7 +218,7 @@ Software tools and research platforms I have built for immunology, virology, and
 - Krammer, Florian; **Li, Lei**; Wilson, Patrick C;   *Emerging from the shadow of hemagglutinin: neuraminidase is an important target for influenza vaccination* **_Cell host & microbe_**   2019 [Pubmed](https://pubmed.ncbi.nlm.nih.gov/31951584/)
 
 ### Performing computational biology research to understand influenza genotype-phenotype corrolations
-- **Li, Lei**; Chang, Deborah; Han, Lei; Zhang, Xiaojian; Zaia, Joseph; Wan, Xiu-Feng;  *Multi-task learning sparse group lasso: a method for quantifying antigenicity of influenza A (H1N1) virus using mutations and variations in glycosylation of Hemagglutinin*    **_BMC bioinformatics_**    2020 [BMC](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-3527-5)
+- **Li, Lei**; Chang, Deborah; Han, Lei; Zhang, Xiaojian; Zaia, Joseph; Wan, Xiu-Feng;  *Multi-task learning sparse group lasso: a method for quantifying antigenicity of influenza A (H1N1) virus using mutations and variations in glycosylation of Hemagglutinin*    **_BMC bioinformatics_**    2020 [BMC](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-3527-5) [Project page](/mtl-sgl/)
 - Han, Lei; **Li, Lei**; Wen, Feng; Zhong, Lei; Zhang, Tong; Wan, Xiu-Feng;     *Graph-guided multi-task sparse learning model: a method for identifying antigenic variants of influenza A (H3N2) virus*    **_Bioinformatics_**    2019 [PMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6298058/)
 - Martin, Brigitte E; Bowman, Andrew S; **Li, Lei**; Nolting, Jacqueline M; Smith, David R; Hanson, Larry A; Wan, Xiu-Feng;   *Detection of antigenic variants of subtype H3 swine influenza A viruses from clinical samples* **_Journal of clinical microbiology_**  2017 [Pubmed](https://pubmed.ncbi.nlm.nih.gov/28077698/)
 
